@@ -4,6 +4,9 @@ abstract class WaterBottle {
 
     abstract void drink();
 
+    void sleep(){
+        System.out.println();
+    }
    }
 
 class NormalBottle extends WaterBottle {

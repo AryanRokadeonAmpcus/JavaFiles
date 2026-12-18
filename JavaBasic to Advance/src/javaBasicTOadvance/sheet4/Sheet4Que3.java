@@ -1,22 +1,26 @@
 package javaBasicTOadvance.sheet4;
 
+import java.security.DrbgParameters;
+import java.util.Scanner;
+
 public class Sheet4Que3 {
     public static void main(String[] args) {
 
-                String str = "MADAM";
+        Scanner sc = new Scanner(System.in);
+        String ap = sc.nextLine();
 
-                String rev = "";
+        String rev = "";
 
-                for (int i = str.length() - 1; i >= 0; i--) {
+        for (int i = ap.length() - 1; i >= 0; i--) {
 
-                    rev = rev + str.charAt(i);
+            rev = rev + ap.charAt(i);
 
-                }
-
-                if (str.equals(rev)) {
-                    System.out.println("Palindrome String");
-                } else {
-                    System.out.println("Not Palindrome String");
-                }
-            }
         }
+
+        if (ap.equals(rev)) {
+            System.out.println("Palindrome String");
+        } else {
+            System.out.println("Not Palindrome String");
+        }
+    }
+}

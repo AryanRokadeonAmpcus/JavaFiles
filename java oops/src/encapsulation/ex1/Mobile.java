@@ -22,4 +22,14 @@ public class Mobile {
         return price;
 
     }
+
+    public static void main(String[] args) {
+
+        Mobile m1 = new Mobile();
+        m1.setPrice(123);
+        m1.setBrand("Xiamoi");
+
+        System.out.println(m1.getPrice());
+        System.out.println(m1.getBrand());
+    }
 }

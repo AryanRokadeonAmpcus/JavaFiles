@@ -49,7 +49,7 @@ class ATM {
     }
 }
 
-public class AtmMachine{
+public class AtmMachine {
     public static void main(String[] args) {
 
         ATM atm = new ATM(1234, 10000);

@@ -1,7 +1,7 @@
 package inheritance.ex1;
 
 
-class Person {
+class  Person {
     String name = "Aryan";
 
     void displayPerson() {

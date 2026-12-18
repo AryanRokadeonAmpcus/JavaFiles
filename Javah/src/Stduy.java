@@ -4,10 +4,10 @@ public class Stduy {
     public static void main(String[] args) {
 
 
-        Vector<Integer>list = new Vector<>();
-        Stack<Integer>object = new Stack<>();
-        LinkedList<Integer>things = new LinkedList<>();
-        ArrayList<Integer>Prices = new ArrayList<>();
+        Vector<Integer> list = new Vector<>();
+        Stack<Integer> object = new Stack<>();
+        LinkedList<Integer> things = new LinkedList<>();
+        ArrayList<Integer> Prices = new ArrayList<>();
         HashMap<String, Integer> num = new HashMap<>();
 
         things.add(231);
@@ -17,9 +17,9 @@ public class Stduy {
 
 
         num.put("Viraj", 12);
-        num.put("2e132",21243);
-        num.put("4322",211);
-        num.put("Adffwe",212);
+        num.put("2e132", 21243);
+        num.put("4322", 211);
+        num.put("Adffwe", 212);
 
         list.add(23);
         list.add(3);

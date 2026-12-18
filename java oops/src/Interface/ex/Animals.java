@@ -1,18 +1,22 @@
 package Interface.ex;
 
 interface Animal {
-    void sound();
+    abstract void sound();
 }
 
-class Dog implements Animal {
-    public void sound() {
-        System.out.println("Dog Barks");
-    }
+interface Dog extends Animal {
+    abstract void sound();
 }
 
 public class Animals {
     public static void main(String[] args) {
-        Dog d = new Dog();
+        Animal d = () -> {
+            System.out.println("Dog barks");
+        };
         d.sound();
+        Animal c = () -> System.out.println("Cat Meows");
+        c.sound();
+        Dog d1 = () -> System.out.println("Dog Barks");
+        d1.sound();
     }
 }
